@@ -14,4 +14,4 @@
 > [!TIP]
 > Для сверки запросите список заново. Заказ, который уже завершили, может остаться в старом сообщении.
 
-[Код плагина](check_orders.py) · [Поиск ID лотов](https://github.com/exfador/fpc_find_id_lots) · [Автор](https://github.com/exfador)
+[<kbd>Код плагина</kbd>](check_orders.py) · [<kbd>Поиск ID лотов</kbd>](https://github.com/exfador/fpc_find_id_lots) · [<kbd>Автор</kbd>](https://github.com/exfador)
