@@ -1,5 +1,3 @@
-![Заказы FunPay](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-check_active_orders.png)
-
 # Номера активных заказов FunPay
 
 Поддержка просит перечислить незакрытые заказы? Отправьте **`/active_orders`** в Telegram-боте, к которому подключён плагин.
